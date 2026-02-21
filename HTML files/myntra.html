@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra</title>
+    <link rel="stylesheet"  href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        header{
+            font-family: Arial;
+            padding:20px;
+            display:flex;
+            flex-direction:row;
+            justify-content:space-between;
+            font-size:18px;
+            align-items:center;
+            background-color:rgb(246,245,245)
+        }
+        nav span {
+            padding-left:10px;
+            padding-right:10px;
+            font-weight: bold;
+            color:gray
+        }
+        .brand-title {
+            color:red;
+            font-size: 40px;
+            font-family:Brush Script MT;
+        }
+        .search-bar {
+            border : 1px solid rgb(211,211,211);
+            padding:10px;
+            background-color: rgb(238,238,238);
+            font-size:14px;
+            width: 250px;
+            display: flex;
+            flex-direction:row;
+            justify-content: space-between;
+            color:gray;
+        }
+        .shortcut-title {
+            font-size: 12px;
+            color:gray;
+            font-weight:bold;
+
+        }
+        .shortcuts{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 150px;
+            text-align:center;
+        }
+        aside{
+            font-size:24px;
+            color:gray;
+            position:fixed;
+            right:10px;
+            top:300px;
+            background-color: whitesmoke;
+            padding:5px;
+            writing-mode:sideways-lr;
+        }
+        aside span{
+            margin-bottom:20px;
+            display:block;
+        }
+
+        article{
+            padding:20px;
+            background-color: black;
+            color:white;
+            font-family:Arial;
+            font-size: 20px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <span class="brand-title">M</span>
+        </div>
+        <div>
+            <nav>
+                <span>MEN</span>
+                <span>WOMEN</span>
+                <span>KIDS</span>
+                <span>HOME</span>
+                <span>BEAUTY</span>
+                <span>GENZ</span>
+                <span>STUDIO</span>
+            </nav>
+        </div>
+        <div>
+            <div class="search-bar">
+                <span class="bi bi-search"></span>
+                <span>search for products,brands and more</span>
+            </div>
+        </div>
+        <div class="shortcuts">
+            <div>
+               <span class="bi bi-person"></span>
+               <span class="shortcut-title">Profile</span>
+            </div>
+        
+            <div>
+               <span class="bi bi-heart"></span>
+              <span class="shortcut-title">Wishlist</span>
+            </div>
+        
+            <div>
+                <span class="bi bi-bag"></span>
+                <span class="shortcut-title">Bag</span>
+            </div>
+        </div>
+    </header>
+    <article>
+        <marquee scrollamount="20" loop="3" direction="right">
+            Offer ... winter sale starts from 20-December-2025 ... 40% off on winter fashion
+        </marquee>
+    <aside>
+        <span class="bi bi-facebook"></span><br>
+        <span class="bi bi-instagram"></span><br>
+        <span class="bi bi-twitter-x"></span><br>
+        <span class="bi bi-youtube"></span><br>
+    </aside>
+</body>
+</html>

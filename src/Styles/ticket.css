@@ -1,0 +1,31 @@
+ .ticket {
+
+            background-color: none;
+
+            border:none;
+
+        }
+
+        dt, dd {
+
+            background-color: black;
+
+            color:white;
+
+            margin-bottom: 5px;
+
+        }
+
+        dl {
+
+            display: grid;
+
+            grid-template-columns: 3fr 9fr;
+
+        }
+
+        button {
+
+            display: none;
+
+        }

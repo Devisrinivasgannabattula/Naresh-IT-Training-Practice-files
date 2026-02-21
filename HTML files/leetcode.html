@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leet Code - JavaScript</title>
+
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+    <style>
+
+        body {
+
+            background-color: rgb(232, 231, 231);
+
+        }
+
+        header {
+
+            padding: 10px;
+
+            font-family: Arial;
+
+            font-size: 15px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+        }
+
+        .btn-premium {
+
+            color:rgb(241, 162, 4);
+
+            border: 1px solid gold;
+
+            padding: 5px;
+
+            border-radius: 5px;
+
+        }
+
+        section {
+
+            display: grid;
+
+            grid-gap: 20px;
+
+            grid-template-columns: 6fr 6fr;
+
+            margin-top: 10px;
+
+        }
+
+        .col-1, .col-2 {
+
+            background-color: white;
+
+            padding: 10px;
+
+            height: 700px;
+
+            overflow: auto;
+
+            border-radius: 5px;
+
+            font-family: Arial;
+
+        }
+        .col-1-header{
+            border-bottom: 1px solid gray;
+        }
+
+        h3 {
+
+            font-family: Arial;
+
+        }
+
+        samp {
+
+            border:1px solid gray;
+
+            padding: 3px;
+
+            border-radius: 5px;
+
+        }
+
+        .note {
+
+            line-height: 20px;
+
+        }
+        .note-1 {
+
+            line-height: 30px;
+            padding: 10 px;
+            border-left:1px solid gainsboro;
+            padding-left: 20px;
+            font-size:small;
+
+        }
+        .note-2{
+            line-height: 30px;
+            padding: 10 px;
+            padding-left: 20px;
+            font-size:small;
+            color:gray;
+            border-top: 1px solid gainsboro;
+            
+        }
+
+        .code-block {
+
+            display: grid;
+
+            grid-template-columns: 1fr 11fr;
+
+        }
+
+        pre {
+
+            margin-left: -150px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div>
+            <span class="bi bi-"></span>
+
+            <span class="bi bi-javascript"></span>
+
+            <span> 30 Days of JavaScript </span>
+
+            <span class="bi bi-chevron-left"></span>
+
+            <span class="bi bi-chevron-right"></span>
+
+            <span class="bi bi-shuffle"></span>
+
+        </div>
+        <div>
+            <span calss="bi bi-"></span>
+            <span calss="bi bi-submit-btn"></span>
+        </div>
+
+        <div>
+
+          <span>Login</span>  <span class="btn-premium">Premium</span>
+
+        </div>
+
+    </header>
+
+    <section>
+
+        <div class="col-1">
+
+            <div role="header">
+                <span class="bi bi-file-text-fill"><font size="small"> Description</font></span><span> | </span.>
+                <span class="bi bi-book-half"> Editorial</span><span> | </span.>
+                <span class="bi bi-flask-fill"> Solutions</span><span> | </span.>
+                <span class="bi bi-clock-history"> Submissions</span>
+
+            </div>
+
+            <div>
+
+                <h3>2667. Create Hello World Function</h3>
+                <span><font color="green" size="small" >Easy</font></span>
+                <span><font color="orange" size="small" >Companies</font></span>
+                <br><br>
+
+                <div class="note">
+
+                    Write a function <samp>createHelloWorld.</samp> It should return a new function that always returns <samp> "Hello World"</samp>
+
+                </div>
+                 <div><p>
+
+                    <b>Example1</b>
+                </p></div>
+                <div class="note-1">
+                    
+               
+
+                <p>
+
+                    <b>Input:</b> args = []<br>
+                    <b>Output:</b> "Hello World"<br>
+                    <b>Explanation:</b><br>
+                    const f = createHelloWorld();<br>
+                    f(); // "Hello World"
+                </p>
+
+                <p>
+
+                    The function returned by createHelloWorld should always return "Hello World".
+
+                </p>
+                </div>
+                <div><p>
+
+                    <b>Example2</b>
+                </p></div>
+
+
+            <div class="note-1">
+                <b>Input:</b> args = [{},null,42]<br>
+                <b>Output:</b> "Hello World"<br>
+                <b>Explanation:</b><br>
+                const f = createHelloWorld();<br>
+                f({}, null, 42); // "Hello World"
+
+                <p> Any arguments could be passed to the function but it should still always return "Hello World".</p>
+            </div>
+
+            <b>Constraints</b>
+               <ul><li>
+                <samp>0 <= args.length <= 10</samp></li>
+               </ul>
+
+            </div>
+
+            <div class="note-2">
+                <p>Seen this question in a real interview before? 1/5</p>
+            </div>
+            <div class="note-2">
+                <b>Accepted</b>&nbsp;   790,028/963.9K &nbsp;&nbsp;  <b>Acceptance Rate</b>  &nbsp; 82.0%
+            </div>
+
+        </div>
+
+        <div class="col-2">
+
+            <div role="header">
+
+                <span class="bi bi-code"></span>
+
+            </div>
+
+            <div class="code-block">
+
+                <div>
+
+                  <ol>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+                    <li></li>
+
+
+
+                  </ol>
+
+                </div>
+
+                <div>
+
+                    <div>
+
+                        <pre>
+
+                            <code>
+
+                                var <var>createHelloWorld</var> = function(args)
+
+                                {
+
+                                    return "Hello !";
+
+                                }
+
+                            </code>
+
+                        </pre>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

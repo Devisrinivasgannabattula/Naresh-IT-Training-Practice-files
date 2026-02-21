@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+    <style>
+
+        .img-flag{ 
+
+            width: 40px;
+
+        }
+
+        .img-player {
+
+            width: 150px;
+
+        }
+
+        .player-grid {
+
+            display: grid;
+
+            grid-template-columns: 6fr 6fr;
+
+        }
+
+        .country {
+
+            font-weight: bold;
+
+            font-size: 35px;
+
+            margin-left: 5px;
+
+        }
+
+        table {
+
+            font-family: Arial;
+
+            
+
+        }
+
+        td {
+
+            background-size: cover;
+
+            background-repeat: no-repeat;
+
+            background-position: center center;
+
+        }
+
+        .player-grid div {
+
+            display: flex;
+
+            flex-direction: column; 
+
+            justify-content: center;
+
+        }
+
+        .first-name {
+
+            color:white;
+
+            font-size: 20px;
+
+        }
+
+        .last-name {
+
+            font-size: 40px;
+
+            font-weight: bold;
+
+            color:white;
+
+            text-shadow: 2px 2px 2px black;
+
+        }
+
+        .btn-load {
+
+            padding: 20px;
+
+            width: 100px;
+
+            text-align: center;
+
+            border:1px solid gray;
+
+            border-radius: 30px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <table  width="100%" border="0" rules="rows" cellspacing="10" cellpadding="20" frame="void">
+
+        <caption> ICC - Men's ODI Batting rankings </caption>
+
+     <colgroup span="1"></colgroup>
+
+        <thead >
+
+            <tr>
+
+                <th width="70">Pos</th>
+
+                <th>Team</th>
+
+                <th width="250">Players</th>
+
+                <th>Rating</th>
+
+                <th>Career Best Rating</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody >
+
+            <tr  height="100" align="center" valign="center">
+
+                <td>01 <span class="bi bi-dot"></span> </td>
+
+                <td><img src="./images/india.png" class="img-flag"><span class="country">IND</span></td>
+
+                <td  background="./images/icc.jpeg">
+
+                    <div class="player-grid">
+
+                        <div>
+
+                            <div class="first-name">Rohit</div>
+
+                            <div class="last-name">SHARMA</div>
+
+                        </div>
+
+                        <div>
+
+                            <img src="./images/rohit.png" class="img-player">
+
+                        </div>
+
+                    </div>
+
+                </td>
+
+                <td>781</td>
+
+                <td>882 v Sri Lanka at Headingley 2019</td>
+
+            </tr>
+
+            <tr align="center" valign="center">
+
+                <td>02 <span class="bi bi-chevron-up"> 2</span> </td>
+
+                <td>
+
+                    <img src="./images/india.png" class="img-flag">
+
+                    <span>IND</span>
+
+                </td>
+
+                <td>
+
+                    Virat KOHLI
+
+                </td>
+
+                <td>773</td>
+
+                <td>
+
+                    909 v England at Headingley 2018
+
+                </td>
+
+            </tr>
+
+        </tbody>
+
+        <tfoot>
+
+            <tr>
+
+                <td colspan="5" align="center">
+
+                    <div class="btn-load">Load More <span class="bi bi-chevron-right"></span> </div>
+
+                </td>
+
+            </tr>
+
+        </tfoot>
+
+    </table>
+
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+    <style>
+
+       header {
+
+         font-size: 20px;
+
+         font-family: Arial;
+
+         border:1px solid gray;
+
+         padding: 10px;
+
+       }
+
+       section nav, aside, main {
+
+         border: 1px solid black;
+
+         margin: 5px;
+
+         padding: 5px;
+
+       }
+
+       main {
+
+        height: 300px;
+
+       }
+
+       @media screen and (min-width:600px){
+
+            header {
+
+                display: flex;
+
+                justify-content: space-between;
+
+                align-items: center;
+
+            }
+
+            header nav span {
+
+                margin-right: 20px;
+
+            }
+
+            button {
+
+                display: none;
+
+            }
+
+            section {
+
+                display: grid;
+
+                grid-template-columns: 2fr 8fr 2fr;
+
+            }
+
+            section nav {
+
+                grid-row: 1;
+
+                grid-column: 1;
+
+            }
+
+            section main {
+
+                grid-row: 1;
+
+                grid-column: 2;
+
+            }
+
+            section aside {
+
+                grid-row: 1;
+
+                grid-column: 3;
+
+            }
+
+       }
+
+       @media screen and (max-width:599px){
+
+           header {
+
+              display: flex;
+
+              justify-content: space-between;
+
+              align-items: center;
+
+           }
+
+           header  nav {
+
+            display: none;
+
+           }
+
+           button {
+
+            display: inline;
+
+            margin-right: 10px;
+
+           }
+
+           section {
+
+                display: grid;
+
+                grid-template-columns: 12fr;
+
+            }
+
+            section nav {
+
+                grid-row: 1;
+
+            }
+
+            section main {
+
+                grid-row: 2;
+
+            }
+
+            section aside {
+
+                grid-row: 3;
+
+            }
+
+       }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div>
+
+            <button class="bi bi-justify"></button> <span>Amazon</span>
+
+        </div>
+
+        <nav>
+
+            <span> Home </span>
+
+            <span> Shop </span>
+
+            <span> Pages </span>
+
+            <span> Docs </span>
+
+            <span> Contact </span>
+
+        </nav>
+
+        <div>
+
+           <span class="bi bi-person-fill"></span> 
+
+           <span class="bi bi-heart"></span>
+
+           <span class="bi bi-cart4"></span>
+
+        </div>
+
+    </header>
+
+    <section>
+
+        <nav>
+
+            Nav
+
+        </nav>
+
+        <main>
+
+            Main
+
+        </main>
+
+        <aside>
+
+            Ads
+
+        </aside>
+
+    </section>
+
+</body>
+
+</html>

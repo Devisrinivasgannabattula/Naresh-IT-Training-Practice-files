@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script type="text/javascript">
+
+        
+
+        function DeleteClick(){
+
+           result =  confirm("Delete Record\nRecord will be deleted permanently");
+
+           if(result==true)
+
+           {
+
+                document.write("<b><font size='7' color='red'>Record Deleted Successfully</font></b><br> <a href='./output.html'>Back</a>");
+
+           }
+
+           else 
+
+           {
+
+               alert("Canceled..");
+
+           }
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <button onclick="DeleteClick()">Delete</button>
+
+</body>
+
+</html>

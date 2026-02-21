@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script type="text/javascript">
+
+        "use strict";
+
+        function bodyload(){
+
+             document.querySelector("img").src = "../public/images/headphones.jpeg";
+
+             document.querySelector("#btnRegister").value = "Register";
+
+             document.querySelector(".btn-login").value = "Login";
+
+        }
+
+    </script>
+
+</head>
+
+<body onload="bodyload()">
+
+    <div>
+
+        <img width="100"  height="100" border="1">
+
+    </div>
+
+    <div>
+
+        <form name="frmRegister">
+
+            <h2>Register</h2>
+
+            <dl>
+
+                <dt>Name</dt>
+
+                <dd><input type="text"></dd>
+
+                <dt>Email</dt>
+
+                <dd><input type="email"></dd>
+
+            </dl>
+
+            <input id="btnRegister" type="button">
+
+        </form>
+
+    </div>
+
+    <div>
+
+        <form name="frmLogin">
+
+            <h2>Login</h2>
+
+            
+
+            <input type="text" placeholder="Your email"> 
+
+            <input class="btn-login" type="button">
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

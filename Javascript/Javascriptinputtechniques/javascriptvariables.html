@@ -1,0 +1,103 @@
+
+
+<!---Javascript var-->
+
+<script>
+
+    function f1()
+
+    {
+
+        var x;          // declaring
+
+        x = 10;         // assignment
+
+        if(x==10)
+
+        {
+
+           var y = 20;  // initializaiton 
+
+           y = 30;      // assignment
+
+           y = 40;      // assignment
+
+           var y = 50;  // shadowing
+
+        }
+
+        document.write("x=" + x + "<br>y=" + y);
+
+    }
+
+    f1();
+
+</script>
+
+
+<!--Javascript let-->
+
+
+<script>
+
+    "use strict";
+
+    function f1()
+
+    {
+
+       let x;       // declaring
+
+        x = 10;     // assignment 
+
+        if(x==10)
+
+        {
+
+           let y = 20;
+
+           y = 30;
+
+           document.write("x=" + x + "<br>y=" + y);
+
+        }
+
+        
+
+    }
+
+    f1();
+
+</script>
+
+
+<!---Global Variables i.e  const and window.variablename=value -->
+   <script>
+
+    "use strict";
+
+     var x = 10;
+
+     let y = 20;
+
+     const z = 30;  
+
+     function f1(){
+
+        window.a = 40;
+
+        document.write("Funciton 1 : x=" + x + " y=" + y + " z=" + z + " a=" + a + "<br>");
+
+     }
+
+     function f2(){
+
+        document.write("Funciton 2 : x=" + x + " y=" + y + " z=" + z + " a=" + a + "<br>");
+
+     }
+
+     f1();
+
+     f2();
+
+</script>

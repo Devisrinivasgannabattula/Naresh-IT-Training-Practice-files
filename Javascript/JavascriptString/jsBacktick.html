@@ -1,0 +1,35 @@
+ <!--- - Backtick is new from ES5+ version. 
+
+   - It allows dynamic values inside string by using a binding expression “${ }”.
+
+   - Binding expression is allowed only in a string with backticks. 
+
+       
+
+           Syntax:
+
+                               ` string ${ dynamic } string `
+
+
+
+   Ex:-->
+
+<script>
+
+    "use strict";
+
+     var uname = prompt("Enter User Name");
+
+     var age = parseInt(prompt("Enter Age"));
+
+
+
+     var msg1 = "Hello !&nbsp;" + uname + "&nbsp;you will be&nbsp;" + (age+1) + "&nbsp;next year.";
+
+     var msg2 = `Hello ! ${uname} you will be ${age+1} next year.`;
+
+     document.write(msg1 + "<br>");
+
+     document.write(msg2);
+
+</script>

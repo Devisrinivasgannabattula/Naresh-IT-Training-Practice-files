@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .input{
+            background-color:antiquewhite;
+            grid-template-columns: 6fr 6fr;
+            display: flexbox;
+            padding-left: 50px;
+            padding-top: 20px;
+            
+            
+        }
+        </style
+</head>
+<body>
+    <h1><center>Pattern Practice</center></h1>
+    <form>
+        <div class="input">
+        <input type="text" pattern="colou?r" name="user">
+        <button>submit</button><span><b>"?" 0 or 1 occurence of character</b></span><br><br>
+        <input type="text" pattern="colou*r" name="user">
+        <button>submit</button><span><b>"*" 0 or more occurence of character</b></span><br><br>
+        <input type="text" pattern="colou+r" name="user">
+        <button>submit</button><span><b> "+" 1 or more occurence of character</b></span><br><br>
+        <input type="text" pattern=".at" name="user">
+        <button>submit</button><span><b> . (dot) any single character</b></span><br><br>
+        <input type="text" pattern="red|blue|green" name="user">
+        <button>submit</button><span><b> | (pipe) indicates multiple choices</b></span><br><br>
+        <input type="text" pattern="gmail\.com" name="user">
+        <button>submit</button><span><b> \ (Backslash) used to transform a meta character into normal ex:gmail\.com</b></span><br><br>
+        <input type="text" pattern="[A-Z,a-z,0-9]" name="user">
+        <button>submit</button><span><b> [ ] --------> defines a set of set of character</b></span><br><br>
+        <input type="text" pattern="[^0-9]" name="user">
+        <button>submit</button><span><b> [^] --------> It excludes  a specified set of characters.It will not allow specified. Ex:[^0-9] not allow numbers from 0 to 9</b></span><br><br>
+        <input type="text" pattern="[A-Z]\d[a-z]" name="user">
+        <button>submit</button><span><b> \d --------> Refers to numeric values. Ex:[A-Z]\d[a-z]</b></span><br><br>
+        <input type="text" pattern="[A-Z]\D[a-z]" name="user">
+        <button>submit</button><span><b> \D --------> Refers to do not allow numeric values. Ex:[A-Z]\D[a-z]</b></span><br><br>
+        <input type="text" pattern="\w" name="user">
+        <button>submit</button><span><b> \w --------> Refers to all word char Ex:\d\w</b></span><br><br>
+        <input type="text" pattern="\d\w\W" name="user">
+        <button>submit</button><span><b> \W --------> Refers to non word chars.All except "_ " Ex:\d\w\W</b></span><br><br>
+        <input type="text" pattern="\d\s\W" name="user">
+        <button>submit</button><span><b> \s --------> Refers to blankspace.</b></span><br><br>
+        <input type="text" pattern="color\i" name="user">
+        <button>submit</button><span><b> \i--------> Ignores captilization of chars in expression</b></span><br><br>
+
+
+        <p><b>THIS IS THE TASK ON PATTERN IN HTML </b></p>
+
+        <input type="text" pattern="^[A-Z][a-z]{3,14}$" name="user">
+        <button>submit</button><span><b> FIRST CAPITAL AFTER SMALL AND MINIMUM 4 CHARS UPTO 15 CHARS</b></span><br><br>
+
+
+
+
+
+        </div>
+
+    </form>
+    
+</body>
+</html>

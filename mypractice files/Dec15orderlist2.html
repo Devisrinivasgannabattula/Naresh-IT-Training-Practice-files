@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <style>
+
+        ol {
+
+            list-style-type:none;
+
+            display: flex;
+
+            padding: 10px;
+
+            background-color: black;
+
+            color:white;
+
+        }
+
+        li::after {
+
+            content: ' > ';
+
+            font-size: 14px;
+
+            padding-left: 10px;
+
+            padding-right: 10px;
+
+            color:gray;
+
+        }
+
+        li:last-child::after {
+
+            content: '';
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <ol>
+
+        <li>Home</li>
+
+        <li>Electronics</li>
+
+        <li>Mobiles</li>
+
+        <li>Apple Mobiles</li>
+
+        <li>Apple iPhone</li>
+
+    </ol>
+
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <style>
+
+        button {
+
+            padding: 10px;
+
+            width: 100px;
+
+            background-color: lightgreen;
+
+        }
+
+        button:active {
+
+            background-color: darkgreen;
+
+            color:white;
+
+            cursor: grab;
+
+        }
+
+        .terms+label {
+
+            color:red;
+
+        }
+
+        .terms:checked+label {
+
+            color:green;
+
+        }
+
+        .terms~button {
+
+            display: none;
+
+        }
+
+        .terms:checked~button {
+
+            display: block;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div>
+
+        <dl>
+
+            <dt>Terms of Service</dt>
+
+            <dd>
+
+                <textarea rows="4" cols="40" disabled> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt numquam quibusdam error sunt repellat possimus iusto optio, quas, corporis blanditiis doloribus labore animi rerum dolorum veniam, quia iste aliquam repudiandae. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Totam, soluta voluptates consectetur laborum nostrum nesciunt deleniti doloribus veniam recusandae eveniet distinctio, aliquam non quam aspernatur sit harum. Non, ratione suscipit.</textarea>
+
+            </dd>
+
+            <dd>
+
+                <input type="checkbox" class="terms"> <label>I Accept</label>
+
+                <br>
+
+                <br>
+
+                <button>Submit</button>
+
+            </dd>
+
+        </dl>
+
+    </div>
+
+    
+
+</body>
+
+</html>

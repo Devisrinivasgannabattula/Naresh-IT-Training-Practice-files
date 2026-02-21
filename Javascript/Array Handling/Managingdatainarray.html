@@ -1,0 +1,45 @@
+ <!-- - Array allocates memory to handle multiple values.
+
+   - Values are stored in memory index. 
+
+   - However we can write and read data from array memory by using a property that maps
+
+     to index.
+
+   - Property is string which maps to index number. 
+
+   
+
+               “0” [property] => 0 [index]
+
+ 
+ 
+ Ex: [ Immediately Invoking Function Expression ]-->
+
+   <script>
+
+    var values = [10, ['A','B'], function(){document.write('Hello from array')}];
+
+    
+
+    document.write(values[0] + "<br>");
+
+    document.write(values[1][1] + "<br>");
+
+    values[2]();
+
+</script>
+
+
+
+ <!-- Ex:-->
+
+   <script>
+
+    var values = [[10, 20],[['Delhi','Hyd']]];
+
+    values[1][0][1] = "Hyderabad";
+
+    document.write(values[1][0][1]);
+
+</script>

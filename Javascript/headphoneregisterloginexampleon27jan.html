@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script type="text/javascript">
+
+        "use strict";
+
+        function bodyload(){
+
+            window.document.images[0].src ="../public/images/headphones.jpeg";
+
+            window.document.forms[0].elements[2].value = "Register";
+
+            window.document.forms[1].elements[0].value = "Login";
+
+        }
+
+    </script>
+
+</head>
+
+<body onload="bodyload()">
+
+    <div>
+
+        <img width="100" height="100" border="1">
+
+    </div>
+
+    <div>
+
+        <form>
+
+            <h2>Register</h2>
+
+            <dl>
+
+                <dt>Name</dt>
+
+                <dd><input type="text"></dd>
+
+                <dt>Email</dt>
+
+                <dd><input type="email"></dd>
+
+            </dl>
+
+            <input type="button">
+
+        </form>
+
+    </div>
+
+    <div>
+
+        <form>
+
+            <h2>Login</h2>
+
+            <input type="button">
+
+            <input type="text" placeholder="Your email"> 
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

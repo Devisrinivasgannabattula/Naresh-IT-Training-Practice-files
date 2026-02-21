@@ -1,0 +1,68 @@
+<!--String Formatting Methods:
+
+   - Javascript provides various methods to format a string dynamically. 
+
+   - String formatting includes font, size, color, style etc.
+
+           
+
+               bold()        
+
+               italics()
+
+               sup()    
+
+               sub()
+
+               fontsize()
+
+               fontcolor()
+
+               toUpperCase()
+
+               toLowerCase() etc.-->
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script>
+
+        function ChangeCase(){
+
+            var username = document.getElementById("txtName").value; 
+
+            document.getElementById("txtName").value = username.toUpperCase();
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <dl>
+
+        <dt>User Name</dt>
+
+        <dd>
+
+            <input type="text" id="txtName" onblur="ChangeCase()" placeholder="Name in block letters">
+
+        </dd>
+
+    </dl>
+
+</body>
+
+</html>

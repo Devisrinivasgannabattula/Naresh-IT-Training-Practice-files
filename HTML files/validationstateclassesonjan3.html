@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <style>
+
+        .user-name+span {
+
+            display: none;
+
+        }
+
+        .user-name~div {
+
+            display: none;
+
+        }
+
+        .user-name:required+span {
+
+            display: inline;
+
+            color:red;
+
+        }
+
+        .user-name:required~div {
+
+            display: block;
+
+            color:red;
+
+            font-size: 14px;
+
+        }
+
+        .user-name:valid+span {
+
+            display: none;
+
+        }
+
+        .user-name:valid~div {
+
+            display: none;
+
+        }
+
+        .password+div {
+
+            display: none;
+
+        }
+
+        .password:invalid+div {
+
+            display: block;
+
+            color:goldenrod;
+
+            font-size: 14px;
+
+        }
+
+        .age:in-range~div {
+
+            display: none;
+
+        }
+
+        .age:out-of-range~div {
+
+            display: block;
+
+            color:red;
+
+            font-size: 14px;
+
+        }
+
+        .age+span {
+
+            display: none;
+
+        }
+
+        .age:focus+span {
+
+            display: inline;
+
+            font-size: 12px;
+
+            color:goldenrod;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <dl>
+
+        <dt>User Name</dt>
+
+        <dd>
+
+            <input type="text" required class="user-name"> <span>*</span>
+
+            <div>User Name Required</div>
+
+        </dd>
+
+        <dt>Password</dt>
+
+        <dd>
+
+            <input type="password" pattern="(?=.*[A-Z])\w{4,10}" class="password">
+
+            <div>Password 4 to 10 chars with 1 uppercase letter.</div>
+
+        </dd>
+
+        <dt>Age</dt>
+
+        <dd>
+
+            <input class="age" type="number" min="15" max="30"> <span>15 to 30</span>
+
+            <div>Age 15 to 30 only</div>
+
+        </dd>
+
+    </dl>
+
+</body>
+
+</html>
